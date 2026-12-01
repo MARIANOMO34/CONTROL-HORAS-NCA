@@ -1,4 +1,4 @@
-const CACHE_NAME = 'control-horas-nca-v33';
+const CACHE_NAME = 'control-horas-nca-v34';
 
 const ARCHIVOS = [
   './',
